@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+*.pdb
+TestResults/
+*.db
+*.db-wal
+*.db-shm
+settings.json
