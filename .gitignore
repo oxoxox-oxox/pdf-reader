@@ -11,3 +11,4 @@ TestResults/
 *.db-wal
 *.db-shm
 settings.json
+publish/
